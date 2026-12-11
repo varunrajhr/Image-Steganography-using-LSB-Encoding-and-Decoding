@@ -1,4 +1,4 @@
-# Image Steganography
+# LSB Image Steganography
 
 A C-based image steganography project that conceals a file within a BMP image using Least Significant Bit (LSB) encoding and retrieves the hidden file through decoding.
 
