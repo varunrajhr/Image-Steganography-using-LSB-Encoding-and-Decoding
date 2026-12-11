@@ -63,4 +63,4 @@ make
 
 - Supports only **24-bit (24 bpp) uncompressed BMP images** as carrier images.
 - The secret file can be of any file type.
-- The carrier image must have sufficient capacity to store the secret file.
+- The carrier image must have sufficient capacity to store the secret file(i.e. carrier image must be more than 8 times the size of the secret file).
