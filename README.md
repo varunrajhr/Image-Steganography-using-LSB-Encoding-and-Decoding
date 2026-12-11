@@ -58,3 +58,9 @@ During encoding, the least significant bits of the carrier image's pixel data ar
 ```bash
 make
 ```
+
+## Requirements and Limitations
+
+- Supports only **24-bit (24 bpp) uncompressed BMP images** as carrier images.
+- The secret file can be of any file type.
+- The carrier image must have sufficient capacity to store the secret file.
