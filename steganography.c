@@ -26,8 +26,8 @@ OperationTpye check_mode(int argc, char *argv[])
 void help_display()
 {
     printf("USAGE:\n");
-    printf("    To encode:          ./LSB_Stegnography.exe -e <source_image.bmp> <secret_file.*> [output_image.bmp]\n");
-    printf("    To decode:          ./LSB_Stegnography.exe -d <encoded_image.bmp> [output_file_name.*]\n");
+    printf("    To encode:          ./LSB_Steganography.exe -e <source_image.bmp> <secret_file.*> [output_image.bmp]\n");
+    printf("    To decode:          ./LSB_Steganography.exe -d <encoded_image.bmp> [output_file_name.*]\n");
     printf("OPTION:\n");
     printf("    -e  encode mode.\n");
     printf("    -d  decode mode.\n");
