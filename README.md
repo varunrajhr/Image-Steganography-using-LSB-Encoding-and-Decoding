@@ -7,7 +7,7 @@ A C-based image steganography project that conceals a file within a BMP image us
 - **LSB Encoding** – Embed a file of any type into a BMP image by modifying the least significant bits of pixel data.
 - **LSB Decoding** – Extract the embedded file from an encoded image.
 - **Capacity Validation** – Check whether the carrier image has sufficient capacity to store the secret file.
-- Magic String Validation – Identify encoded images by checking for a predefined magic string embedded in the image data before decoding.
+- **Magic String Validation** – Identify encoded images by checking for a predefined magic string embedded in the image data before decoding.
 - **Flexible Output** – Specify custom output filenames or use default filenames.
 
 ## Technologies Used
