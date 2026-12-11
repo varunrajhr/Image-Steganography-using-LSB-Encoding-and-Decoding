@@ -22,13 +22,13 @@ A C-based image steganography project that conceals a file within a BMP image us
 ### Encoding
 
 ```bash
-./LSB_Stegnography.exe -e <source_image.bmp> <secret_file.*> [output_image.bmp]
+./LSB_Steganography.exe -e <source_image.bmp> <secret_file.*> [output_image.bmp]
 ```
 
 ### Decoding
 
 ```bash
-./LSB_Stegnography.exe -d <encoded_image.bmp> [output_file_name.*]
+./LSB_Steganography.exe -d <encoded_image.bmp> [output_file_name.*]
 ```
 
 ### Options
